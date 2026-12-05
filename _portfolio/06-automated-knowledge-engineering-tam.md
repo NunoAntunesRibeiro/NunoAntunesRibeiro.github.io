@@ -30,13 +30,6 @@ Key contributions include:
 - [*Semi-Automated Knowledge Engineering and Process Mapping for Total Airport Management*](https://arxiv.org/abs/2603.26076)  
   Teo, D., Sam, A., Koh, C. S. M., Nagi, R., & Ribeiro, N. A. (2026). *Proceedings of the 29th International Conference on Information Fusion (FUSION 2026), IEEE.*
 
-## Research Funding
-
-- **National Research Foundation Singapore**  
-  *Total Environment for Next-Gen Airport Management Experimentation Platform (TEN-X)*  
-  Overall Project Award: SGD 6,920,853  
-  SUTD Work Package: SGD 1,158,307
-
 ## Research Collaboration
 
 This research is being developed within TEN-X together with **A*STAR and airport stakeholders**, with the objective of building structured operational knowledge that can support future Total Airport Management capabilities.
